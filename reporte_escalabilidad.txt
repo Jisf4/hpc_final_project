@@ -1,0 +1,78 @@
+
+=== Análisis de escalabilidad fuerte ===
+
+---- Nodos: 5 ----
+Fracción serial (Amdahl): s = 1.000
+Hilo para límite de escalabilidad: p ≈ 2
+Caída de eficiencia: 99.8%
+
+Resultado: escasa escalabilidad, alto overhead.
+
+---- Nodos: 11 ----
+Fracción serial (Amdahl): s = 0.559
+Hilo para límite de escalabilidad: p ≈ 4
+Caída de eficiencia: 94.8%
+
+Resultado: escasa escalabilidad, alto overhead.
+
+---- Nodos: 12 ----
+Fracción serial (Amdahl): s = 0.535
+Hilo para límite de escalabilidad: p ≈ 4
+Caída de eficiencia: 93.9%
+
+Resultado: escasa escalabilidad, alto overhead.
+
+---- Nodos: 15 ----
+Fracción serial (Amdahl): s = 0.245
+Hilo para límite de escalabilidad: p ≈ 8
+Caída de eficiencia: 87.6%
+
+Resultado: escalabilidad moderada.
+
+---- Nodos: 17 ----
+Fracción serial (Amdahl): s = 0.325
+Hilo para límite de escalabilidad: p ≈ 8
+Caída de eficiencia: 91.2%
+
+Resultado: escalabilidad moderada.
+
+
+
+=== Análisis de escalabilidad débil ===
+
+
+THREAD = 1
+N_min=5, T_min=0.00009s
+N_max=17, T_max=36.94410s
+Factor de crecimiento = 423505.74
+Clasificación: Mala escalabilidad débil
+
+THREAD = 2
+N_min=5, T_min=0.00057s
+N_max=17, T_max=21.60720s
+Factor de crecimiento = 37775.22
+Clasificación: Mala escalabilidad débil
+
+THREAD = 4
+N_min=5, T_min=0.00042s
+N_max=17, T_max=14.34260s
+Factor de crecimiento = 33937.50
+Clasificación: Mala escalabilidad débil
+
+THREAD = 8
+N_min=5, T_min=0.00053s
+N_max=17, T_max=12.56140s
+Factor de crecimiento = 23595.69
+Clasificación: Mala escalabilidad débil
+
+THREAD = 16
+N_min=5, T_min=0.00081s
+N_max=17, T_max=15.96130s
+Factor de crecimiento = 19707.89
+Clasificación: Mala escalabilidad débil
+
+THREAD = 24
+N_min=5, T_min=0.00173s
+N_max=17, T_max=17.55530s
+Factor de crecimiento = 10166.61
+Clasificación: Mala escalabilidad débil
